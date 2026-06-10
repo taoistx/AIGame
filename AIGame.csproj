@@ -1,0 +1,26 @@
+<Project Sdk="Godot.NET.Sdk/4.6.2">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>AIGame</RootNamespace>
+    <ImplicitUsings>true</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Exclude sibling console app projects - they have their own .csproj -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);AiService.TestConsole\**;AiBridge\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <!-- Explicitly exclude all obj/bin directories from sibling projects -->
+  <ItemGroup>
+    <Compile Remove="AIGame.AiService\obj\**" />
+    <Compile Remove="AiBridge\obj\**" />
+    <Compile Remove="AiService.TestConsole\obj\**" />
+    <Compile Remove="AIGame.AiService\bin\**" />
+    <Compile Remove="AiBridge\bin\**" />
+    <Compile Remove="AiService.TestConsole\bin\**" />
+    <None Include="AIGame.AiService\obj\**" />
+    <None Include="AiBridge\obj\**" />
+    <None Include="AiService.TestConsole\obj\**" />
+    <None Include="AIGame.AiService\bin\**" />
+    <None Include="AiBridge\bin\**" />
+    <None Include="AiService.TestConsole\bin\**" />
+  </ItemGroup>
+</Project>

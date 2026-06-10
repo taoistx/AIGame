@@ -1,0 +1,54 @@
+{
+  "default_provider": "deepseek",
+  "providers": {
+	"openai": {
+	  "type": "openai",
+	  "api_key": "${OPENAI_API_KEY}",
+	  "base_url": "https://api.openai.com/v1",
+	  "model": "gpt-4o-mini",
+	  "default_parameters": {
+		"temperature": 0.7,
+		"max_tokens": 200
+	  }
+	},
+	"anthropic": {
+	  "type": "anthropic",
+	  "api_key": "${ANTHROPIC_API_KEY}",
+	  "base_url": "https://api.anthropic.com/v1",
+	  "model": "claude-sonnet-4-20250514",
+	  "default_parameters": {
+		"temperature": 0.8,
+		"max_tokens": 200
+	  }
+	},
+	"deepseek": {
+	  "type": "openai",
+	  "api_key": "sk-c5e838c47144496080fa1f197fcf16f7",
+	  "base_url": "https://api.deepseek.com",
+	  "model": "deepseek-chat",
+	  "default_parameters": {
+		"temperature": 0.7,
+		"max_tokens": 200
+	  }
+	},
+	"local": {
+	  "type": "openai",
+	  "api_key": "not-needed",
+	  "base_url": "http://localhost:1234/v1",
+	  "model": "local-model",
+	  "default_parameters": {
+		"temperature": 0.7,
+		"max_tokens": 200
+	  }
+	}
+  },
+  "retry": {
+	"max_retries": 3,
+	"base_delay_ms": 1000,
+	"max_delay_ms": 10000
+  },
+  "timeout_ms": 30000,
+  "rate_limit": {
+	"max_requests_per_minute": 60
+  }
+}

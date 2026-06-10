@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# C# project files
+*.cs.uid
+*.old
+bin/
+obj/
+[Aa]i[Bb]ridge/[Bb]in/
+[Aa]i[Bb]ridge/[Oo]bj/
+[Aa]i[Ss]ervice.TestConsole/[Bb]in/
+[Aa]i[Ss]ervice.TestConsole/[Oo]bj/
+
+# OS files
+Thumbs.db
+.DS_Store
